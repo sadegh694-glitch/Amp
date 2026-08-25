@@ -1,0 +1,25 @@
+{
+  "name": "سامانه پایش الکترولایزر",
+  "short_name": "پایش الکترولایزر",
+  "description": "داشبورد پایش تولید و توان الکترولایزرها",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071923",
+  "theme_color": "#071923",
+  "icons": [
+    {
+      "src": "assets/electrolyzer-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/electrolyzer-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
